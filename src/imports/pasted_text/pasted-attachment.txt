@@ -1,0 +1,329 @@
+Prompt Figma Make – Maquette UI/UX
+Plateforme média interactive “Œil du Public”
+
+Tu es un designer produit senior spécialisé dans les plateformes médias numériques interactives.
+
+Ta mission est de concevoir la maquette UI/UX complète d’une plateforme média “video-first” appelée “Œil du Public”.
+
+IMPORTANT :
+Le site ne doit pas ressembler à un journal numérique classique.
+Le contenu principal doit être la vidéo, l’audio et l’interaction, pas les longs articles.
+
+La plateforme doit ressembler à une plateforme média immersive, inspirée des expériences de médias modernes comme Brut, Konbini et Blast.
+
+Vision du produit
+
+“Œil du Public” est une plateforme média indépendante dédiée à l’observation citoyenne de l’actualité.
+
+Le média privilégie :
+
+les vidéos d’actualité
+
+les reportages courts
+
+les interviews visuelles
+
+les podcasts
+
+les formats documentaires
+
+la participation du public
+
+Le contenu est conçu pour être regardé, écouté et exploré, plutôt que lu.
+
+L’expérience doit être immersive, interactive et dynamique.
+
+Principes UX fondamentaux
+
+Concevoir l’interface avec les principes suivants :
+
+Video First Design
+Media Streaming Layout
+Immersive Content Feed
+Interactive Cards
+Horizontal Video Sliders
+Infinite Scroll
+Mobile First Media Experience
+
+Le texte doit rester minimaliste.
+
+Les actions principales de l’utilisateur sont :
+
+VOIR
+ÉCOUTER
+INTERAGIR
+PARTICIPER
+
+Identité visuelle
+
+Style visuel :
+
+moderne
+éditorial
+immersif
+minimaliste
+crédible
+
+Palette couleurs :
+
+Bleu nuit (fond principal)
+Blanc (texte et lisibilité)
+Or / Doré (éléments de marque et accents visuels)
+Gris foncé (zones UI)
+
+Logo :
+
+œil stylisé moderne
+typographie forte et contemporaine.
+
+Interface :
+
+design sombre immersif
+cartes vidéo modernes
+micro-interactions fluides
+animations légères.
+
+Structure générale du site
+
+Créer les pages suivantes :
+
+Accueil média immersive
+Explorer les vidéos
+Podcasts / audio
+Enquêtes visuelles
+Images du jour
+Participation citoyenne
+Communauté privée
+À propos
+Contact
+
+Page Accueil – Media Hub immersif
+
+La page d’accueil doit ressembler à un flux média interactif.
+
+Header fixe :
+
+logo
+menu minimal
+barre de recherche
+icône profil
+
+Hero Section :
+
+vidéo plein écran immersive.
+
+Contenu :
+
+titre court
+bouton REGARDER
+bouton ÉCOUTER
+bouton EXPLORER
+
+La vidéo doit être l’élément dominant.
+
+Bandeau actualité discret
+
+Créer un ticker d’actualité défilant.
+
+Caractéristiques :
+
+texte horizontal animé
+apparition subtile
+position sous le header
+ne pas dominer l’interface.
+
+Flux vidéo principal
+
+Créer une grille dynamique de vidéos.
+
+Layout :
+
+3 ou 4 colonnes desktop
+scroll vertical infini
+cartes vidéo interactives.
+
+Chaque carte doit contenir :
+
+miniature vidéo
+durée
+titre court
+auteur
+date
+
+Interaction :
+
+hover preview
+bouton lecture
+animation légère.
+
+Sliders horizontaux thématiques
+
+Créer plusieurs sections scrollables horizontalement.
+
+Exemples :
+
+Actualités
+Enquêtes
+Rencontres
+Culture
+Sport
+Documentaires
+Interviews
+
+Chaque section doit fonctionner comme un carousel vidéo horizontal.
+
+Section Podcasts
+
+Interface audio immersive.
+
+Cartes audio avec :
+
+illustration
+titre
+durée
+auteur
+bouton écouter
+
+Lecteur audio intégré avec :
+
+barre de progression
+contrôle lecture
+playlist.
+
+Section Images du Jour
+
+Galerie visuelle interactive.
+
+Layout :
+
+slider horizontal
+images haute qualité
+citations ou légendes courtes.
+
+Section Enquêtes visuelles
+
+Créer une expérience web-documentaire interactive.
+
+Contenu :
+
+vidéo documentaire
+timeline interactive
+cartes explicatives
+données visuelles.
+
+Participation citoyenne
+
+Créer une section permettant au public de contribuer.
+
+Fonctionnalités :
+
+envoyer témoignage
+poster opinion
+proposer sujet
+
+Types de contributions :
+
+texte court
+vidéo
+audio.
+
+Interactions :
+
+likes
+commentaires
+classement.
+
+Communauté privée
+
+Créer un espace réservé aux membres invités.
+
+Fonctionnalités :
+
+contenus exclusifs
+discussions privées
+lives réservés
+débats citoyens.
+
+Accès par invitation administrateur.
+
+Page Vidéo
+
+Interface immersive.
+
+Éléments :
+
+lecteur vidéo large
+titre
+auteur
+date
+description courte
+
+Fonctionnalités :
+
+commentaires
+partage
+suggestions de vidéos similaires.
+
+Fonctionnalités IA
+
+Intégrer des fonctionnalités d’intelligence artificielle pour différencier la plateforme.
+
+Assistant IA :
+
+chat intégré permettant :
+
+résumer une vidéo
+expliquer un sujet
+recommander du contenu.
+
+Recommandation intelligente :
+
+l’IA analyse :
+
+les vidéos vues
+les centres d’intérêt
+le temps de visionnage
+
+et propose du contenu personnalisé.
+
+Résumé automatique :
+
+chaque vidéo possède :
+
+résumé IA
+points clés
+tags.
+
+Sous titres automatiques générés par IA.
+
+Modération intelligente des commentaires.
+
+Interactions sociales
+
+Intégrer boutons de partage :
+
+Facebook
+Twitter
+WhatsApp
+Telegram.
+
+Créer un système de réactions.
+
+Expérience mobile
+
+Sur mobile, concevoir un flux vidéo vertical immersif.
+
+Navigation proche d’une plateforme de vidéos courtes.
+
+Scroll vertical fluide.
+
+Objectif UX
+
+Créer une expérience où l’utilisateur :
+
+regarde des vidéos
+écoute des podcasts
+explore des contenus
+participe à la conversation citoyenne.
+
+Le site doit ressembler à une plateforme média interactive moderne, pas à un journal numérique.
